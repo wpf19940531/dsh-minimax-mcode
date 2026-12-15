@@ -4,6 +4,16 @@
 
 > **非官方社区插件**：本项目不是 MiniMax 或 DeepSeek 官方发布的插件，使用时需要你自己的 MiniMax MCode 订阅；配置使用 MiniMax MCode 的 OAuth 公共客户端接入，请自行确认符合服务条款。仓库默认使用 MIT License。
 
+## 界面截图
+
+![MiniMax MCode 界面截图：OAuth 登录状态、订阅配额与设置页](docs/screenshot-settings-quota.png)
+
+登录后，设置页显示账号状态、五小时与每周配额、刷新时间；输入区底部同时出现配额徽标。
+
+![MiniMax MCode 界面截图：模型选择与订阅配额](docs/screenshot-model-picker-quota.png)
+
+模型选择器里的 MiniMax MCode 分组提供四个模型，配额徽标与当前模型一起显示。
+
 ## 使用
 
 1. 启用插件后，打开 **设置 → MiniMax MCode**（插件设置分组里同名条目）。
