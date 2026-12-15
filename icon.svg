@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none" role="img" aria-label="MiniMax MCode">
+  <defs>
+    <linearGradient id="mmx-bg" x1="3" y1="2" x2="33" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5B8CFF"/>
+      <stop offset="0.55" stop-color="#7A5CFF"/>
+      <stop offset="1" stop-color="#D44DFF"/>
+    </linearGradient>
+    <linearGradient id="mmx-ink" x1="8" y1="7" x2="28" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9E4FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="url(#mmx-bg)"/>
+  <rect x="1.5" y="1.5" width="33" height="33" rx="9" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+  <path d="M8.5 25.8V13.2c0-1.26 1.53-1.9 2.42-1.02l5.04 4.9c.58.56 1.5.56 2.08 0l5.04-4.9c.89-.88 2.42-.24 2.42 1.02v12.6" stroke="url(#mmx-ink)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12.1 9.4h2.1M21.8 9.4h2.1" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.7" stroke-linecap="round"/>
+  <circle cx="28.6" cy="8" r="2.3" fill="#FFFFFF"/>
+  <circle cx="28.6" cy="8" r="1.05" fill="#7A5CFF"/>
+</svg>

@@ -1,0 +1,33 @@
+- insert:
+    - id: minimax-mcode
+      name: dsh-minimax-mcode
+      config: {}
+    - id: llm-pi-ai-minimax-mcode
+      name: '@deepseek-ai/dsh-llm-pi-ai/provider'
+      config:
+        provider: minimax-mcode
+        displayName: MiniMax MCode
+        api: anthropic-messages
+        # pi-ai appends /v1/messages; keep this base URL without its own /v1.
+        baseURL: https://agent.minimax.cn/mavis/api/v1/llm
+        models:
+          - id: MiniMax-M4
+            name: MiniMax M4
+            contextWindow: 400000
+            maxTokens: 128000
+            input: [text, image]
+          - id: DeepSeek-Flash
+            name: DeepSeek V4.1 Flash
+            contextWindow: 400000
+            maxTokens: 128000
+            input: [text, image]
+          - id: MiniMax-M3
+            name: MiniMax M3
+            contextWindow: 512000
+            maxTokens: 128000
+            input: [text, image]
+          - id: MiniMax-M3.1-Flash
+            name: MiniMax M3.1 Flash
+            contextWindow: 512000
+            maxTokens: 128000
+            input: [text, image]
