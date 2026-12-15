@@ -83,13 +83,16 @@
   "quotaFetchFailed": "Could not fetch quota",
   "remainingCount": "{count} / {total} remaining",
   "remainingPercentValue": "{percent}% remaining",
-  "meta": {
-    "title": "MiniMax MCode OAuth",
-    "description": "Sign in to DeepSeek Harness with MiniMax MCode device-code OAuth, view your subscription quota, and use MiniMax MCode models. Open Settings → MiniMax MCode to manage sign-in, then pick a MiniMax MCode model in the model picker. The plugin stores your OAuth grant on this machine and uses it only for MiniMax MCode model and quota requests; disabling the plugin removes its model route and quota view without signing you out."
-  },
   "errorHttp": "The MiniMax service request failed. Please try again shortly.",
   "errorApi": "The MiniMax service is temporarily unavailable. Please try again shortly.",
   "errorRevokeFailed": "Local sign-in was cleared, but remote authorization revocation could not be confirmed. If you are concerned the token is still active, remove this authorization in your MiniMax account.",
   "errorCredentialDeleteFailed": "The local credential record could not be removed. Restart DSH, check whether you are still signed in, then sign out again, or delete minimax-mcode/oauth in credential management.",
-  "reauthBadge": "Sign-in expired"
+  "reauthBadge": "Sign-in expired",
+  "quotaBrand": "MCode",
+  "dockVideoShort": "Video",
+  "quotaRefreshHint": "Fetch the subscription quota again",
+  "meta": {
+    "title": "MiniMax MCode OAuth",
+    "description": "Sign in to DeepSeek Harness with MiniMax MCode device-code OAuth, view your subscription quota, and use MiniMax MCode models. Open Settings → MiniMax MCode to manage sign-in, then pick a MiniMax MCode model in the model picker. The plugin stores your OAuth grant on this machine and uses it only for MiniMax MCode model and quota requests; disabling the plugin removes its model route and quota view without signing you out."
+  }
 }

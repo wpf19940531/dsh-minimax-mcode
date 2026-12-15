@@ -83,13 +83,16 @@
   "quotaFetchFailed": "配额获取失败",
   "remainingCount": "剩余 {count} / {total} 条",
   "remainingPercentValue": "剩余 {percent}%",
-  "meta": {
-    "title": "MiniMax MCode OAuth",
-    "description": "用 MiniMax MCode 的设备码 OAuth 登录 DeepSeek Harness，查看订阅配额，并使用 MiniMax MCode 模型。打开「设置 → MiniMax MCode」管理登录，然后在模型选择器中选择 MiniMax MCode 的模型。插件在本机保存 OAuth 授权，并仅用它访问 MiniMax MCode 的模型与配额接口；停用插件会移除模型路由和配额视图，不会自动退出登录。"
-  },
   "errorHttp": "MiniMax 服务请求失败，请稍后重试。",
   "errorApi": "MiniMax 服务暂时不可用，请稍后重试。",
   "errorRevokeFailed": "本机登录已清除，但未能确认远端授权已撤销。若担心令牌仍有效，请在 MiniMax 账号的授权管理中移除该授权。",
   "errorCredentialDeleteFailed": "本机凭据记录未能删除。请重启 DSH，确认仍为已登录后再次退出，或在凭据管理中删除 minimax-mcode/oauth。",
-  "reauthBadge": "登录已过期"
+  "reauthBadge": "登录已过期",
+  "quotaBrand": "MCode",
+  "dockVideoShort": "视频",
+  "quotaRefreshHint": "重新读取订阅配额",
+  "meta": {
+    "title": "MiniMax MCode OAuth",
+    "description": "用 MiniMax MCode 的设备码 OAuth 登录 DeepSeek Harness，查看订阅配额，并使用 MiniMax MCode 模型。打开「设置 → MiniMax MCode」管理登录，然后在模型选择器中选择 MiniMax MCode 的模型。插件在本机保存 OAuth 授权，并仅用它访问 MiniMax MCode 的模型与配额接口；停用插件会移除模型路由和配额视图，不会自动退出登录。"
+  }
 }

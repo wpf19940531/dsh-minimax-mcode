@@ -8,17 +8,17 @@
 
 ![MiniMax MCode 截图：主界面设置页的 OAuth 登录状态与五小时、每周订阅配额](docs/screenshot-settings-quota.png)
 
-登录后，设置页显示账号状态、五小时与每周配额、刷新时间；输入区底部同时出现配额徽标。
+登录后，设置页显示账号状态、五小时与每周配额、刷新时间；当会话当前选用 MiniMax MCode 分组的模型时，模型选择器左侧会出现配额读数。
 
 ![MiniMax MCode 截图：模型选择器中的四个模型与订阅配额徽标](docs/screenshot-model-picker-quota.png)
 
-模型选择器里的 MiniMax MCode 分组提供四个模型，配额徽标与当前模型一起显示。
+模型选择器里的 MiniMax MCode 分组提供四个模型；只有当前模型属于该分组时，模型选择器左侧才显示配额读数，点击后可查看进度条浮层并刷新。
 
 ## 使用
 
 1. 启用插件后，打开 **设置 → MiniMax MCode**（插件设置分组里同名条目）。
 2. 点击 **登录 MiniMax MCode**。页面会显示一次性设备码和授权链接；在浏览器中打开链接、确认设备码即可。插件会自动完成剩余步骤。
-3. 登录后设置页立即显示五小时、每周订阅配额，以及可用时的视频额度。配额每 5 分钟重新获取；也可点击刷新。对话输入区底部会出现配额小徽标。
+3. 登录后设置页立即显示五小时、每周订阅配额，以及可用时的视频额度。配额每 5 分钟重新获取；也可点击刷新。当会话当前模型属于 MiniMax MCode 分组时，模型选择器左侧会出现配额读数；点击读数会弹出带进度条的浮层，可查看重置时间并手动刷新。切换到其他提供商的模型时该读数自动隐藏。
 4. 打开模型选择器，选择 **MiniMax MCode** 分组下的 `MiniMax M4`、`DeepSeek V4.1 Flash`、`MiniMax M3` 或 `MiniMax M3.1 Flash`，然后正常发消息。DeepSeek V4.1 Flash 在接口中的模型 ID 是 `DeepSeek-Flash`。
 5. 再次在设置页点击 **退出登录** 可结束本地登录；确认后插件会清除本机凭据并尝试撤销刷新令牌。
 
@@ -33,7 +33,7 @@
 
 - 此版本固定使用中国站（`cn`）的 MiniMax MCode 路由；不支持在设置里切到国际站。
 - 令牌到期会被自动提前刷新，配额请求遇到登录过期也会刷新一次并重试。若某个**普通模型请求**才首次发现登录过期，DSH 不会在收到 HTTP 401 后自动重放同一次生成；请等待自动刷新，或打开设置页重新登录后再发一次。
-- 列出 MCode 的四个可用模型：MiniMax M4、DeepSeek V4.1 Flash、MiniMax M3 和 MiniMax M3.1 Flash；模型是否可用取决于你的订阅或服务端权限。配置接受 `text`、`image` 输入；MCode 服务另有 video 能力，但当前 DSH pi-ai 配置不接受 video 输入。未声明 reasoning/thinking 档位，使用 provider 默认行为。
+- 列出 MCode 的四个可用模型：MiniMax M4、DeepSeek V4.1 Flash、MiniMax M3 和 MiniMax M3.1 Flash；模型是否可用取决于你的订阅或服务端权限。配置接受 `text`、`image` 输入；MCode 服务另有 video 能力，但当前 DSH pi-ai 配置不接受 video 输入。四个模型都通过 Anthropic 兼容接口的 adaptive thinking（`thinking.type=adaptive` + `output_config.effort`）开放推理强度：`low`、`medium`、`high`、`xhigh`、`max`，默认不指定等级（沿用服务端默认）。不提供关闭思考的 `off` 档：网关要求 M4 与 M3.1 Flash 必须开启思考，M3 的供应商默认也能返回思考内容。
 - 订阅档位、积分余额和企业席位等更详细的 membership 信息不在此版本展示；只展示 MCode 配额接口返回的五小时/每周（以及可用时的视频）份额。
 - 如果没有已启用的 credentials 服务，插件会在设置页说明不可用，不能登录或恢复授权。
 
