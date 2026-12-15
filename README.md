@@ -6,11 +6,11 @@
 
 ## 界面截图
 
-![MiniMax MCode 界面截图：OAuth 登录状态、订阅配额与设置页](docs/screenshot-settings-quota.png)
+![MiniMax MCode 截图：主界面设置页的 OAuth 登录状态与五小时、每周订阅配额](docs/screenshot-settings-quota.png)
 
 登录后，设置页显示账号状态、五小时与每周配额、刷新时间；输入区底部同时出现配额徽标。
 
-![MiniMax MCode 界面截图：模型选择与订阅配额](docs/screenshot-model-picker-quota.png)
+![MiniMax MCode 截图：模型选择器中的四个模型与订阅配额徽标](docs/screenshot-model-picker-quota.png)
 
 模型选择器里的 MiniMax MCode 分组提供四个模型，配额徽标与当前模型一起显示。
 
